@@ -1,11 +1,11 @@
-# Better Start Taste Constellation — Prototype 4
+# Better Start — Make It Yours, Prototype 5
 
-A 90-second, tap-first personalization experience replacing the longer Better Start Interview.
+A 90-second, tap-first personalization experience replacing the longer Better Start Interview. User-facing language stays plain and conversational; the playful interaction supplies the visual character.
 
 ## The flow
 
-1. Choose broad interests that catch your eye.
-2. Explore adaptive neighborhoods generated only from those choices.
+1. Choose human statements that sound like you.
+2. Pick more specific interests generated from those choices.
 3. React to a final set of recognizable names and specific ideas, with one optional free-text field.
 4. Finish with a portable starting profile.
 
