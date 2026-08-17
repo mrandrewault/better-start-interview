@@ -1,4 +1,4 @@
-# Better Start Interview — Prototype 1
+# Better Start Interview — Prototype 3
 
 A standalone, no-backend prototype of the Better Start personalization interview.
 
@@ -7,7 +7,8 @@ A standalone, no-backend prototype of the Better Start personalization interview
 - Ten short interview screens with cards, text prompts, sliders and hard boundaries
 - A live portrait that evolves with the answers
 - Automatic local saving in the current browser
-- A sample personalized Reader preview
+- An honest profile-ready handoff with no fake headlines or placeholder Reader
+- The complete Generic Reader composition rules embedded in the exported profile
 - Downloadable JSON profile for later database/import work
 - Responsive mobile layout
 
