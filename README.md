@@ -1,18 +1,17 @@
-# Better Start Interview — Prototype 3
+# Better Start Taste Constellation — Prototype 4
 
-A standalone, no-backend prototype of the Better Start personalization interview.
+A 90-second, tap-first personalization experience replacing the longer Better Start Interview.
 
-## What works
+## The flow
 
-- Ten short interview screens with cards, text prompts, sliders and hard boundaries
-- A live portrait that evolves with the answers
-- Automatic local saving in the current browser
-- An honest profile-ready handoff with no fake headlines or placeholder Reader
-- The complete Generic Reader composition rules embedded in the exported profile
-- Downloadable JSON profile for later database/import work
-- Responsive mobile layout
+1. Choose broad interests that catch your eye.
+2. Explore adaptive neighborhoods generated only from those choices.
+3. React to a final set of recognizable names and specific ideas, with one optional free-text field.
+4. Finish with a portable starting profile.
 
-No existing Better Start Reader or video project is touched. Public account URLs are only saved locally; this prototype does not connect to external services.
+The prototype deliberately does not ask about layout, mood, safety settings, radio preferences, location, or connected accounts. Better Start supplies strong defaults and asks for refinements later, in context.
+
+Profiles and progress are saved only in the current browser. The live personalized feed builder is not connected yet, so the completion screen is explicit about stopping at a finished profile rather than displaying invented content.
 
 ## Run locally
 
@@ -20,5 +19,3 @@ No existing Better Start Reader or video project is touched. Public account URLs
 pnpm install
 pnpm dev
 ```
-
-Then open `http://localhost:3000`.
